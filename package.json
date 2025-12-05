@@ -1,0 +1,27 @@
+{
+  "name": "redis-server",
+  "version": "1.0.0",
+  "description": "Redis-powered task service with REST API, caching, queues, and rate limiting",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node main.js",
+    "worker": "node main.js",
+    "dev": "NODE_ENV=development node main.js",
+    "test": "echo \"No tests defined\" && exit 0"
+  },
+  "keywords": [
+    "redis",
+    "express",
+    "queue",
+    "cache"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1",
+    "morgan": "^1.10.0",
+    "redis": "^5.10.0",
+    "uuid": "^9.0.1"
+  }
+}
